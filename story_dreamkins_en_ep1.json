@@ -1,0 +1,44 @@
+{
+  "character_sheet": "High-quality 3D cartoon animation, colorful Indian jungle environment, cinematic lighting, Chintu a cute white rabbit wearing a sky-blue vest, Golu a chubby grey baby elephant wearing a yellow neck scarf, Minku a mischievous brown monkey wearing a red bandana",
+  "voice": "en-US-AndrewNeural",
+  "title": "Minku Washed Cotton Candy in the River… Watch What Happened! ☁️😂 | ARYAN DREAMKINS #Shorts",
+  "description": "Minku the cheeky monkey thought he could sneak away with Golu's giant pink cotton candy—until he tried to wash it in the river! 🐒☁️😂 Watch Chintu and Golu's hilarious reaction!\n\n💡 Moral: Greed never pays, and sharing with friends makes every treat twice as sweet!\n\n🔔 Subscribe to ARYAN DREAMKINS for daily 3D cartoon adventures!\n\n#Shorts #AryanDreamkins #MoralStories #3DCartoon #FunnyShorts #KidsStories",
+  "scenes": [
+    {
+      "hindi_text": "Whoa! Minku the monkey just swiped Golu's giant glowing pink cotton candy and dashed toward the river!",
+      "scene_prompt": "Dynamic wide action shot, mischievous brown monkey Minku in a red bandana sprinting through the jungle holding a huge fluffy pink cotton candy stick while baby elephant Golu in a yellow scarf chases in surprise",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+2Hz"
+    },
+    {
+      "hindi_text": "Golu sighed sadly, Chintu! I waited all morning at the jungle fair for that sweet cloud!",
+      "scene_prompt": "Close-up emotional shot, baby elephant Golu looking sad with drooping ears while clever white rabbit Chintu in a sky-blue vest pats Golu's trunk with a knowing smile",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "-6Hz"
+    },
+    {
+      "hindi_text": "Meanwhile, Minku chuckled greedily by the river. Look how dusty it got! Let me rinse it clean before I eat it all!",
+      "scene_prompt": "Medium shot by a sparkling jungle river, Minku monkey grinning greedily while holding the giant pink cotton candy right over the clear water",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+6Hz"
+    },
+    {
+      "hindi_text": "Splash! The moment Minku dipped it into the water, the entire cotton candy vanished into thin air!",
+      "scene_prompt": "Funny dramatic close-up, Minku monkey staring with wide shocked eyes and jaw dropped at an empty wooden stick dripping water as pink swirls dissolve in the river",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "Minku gasped, Where did my magic cloud go? Behind him, Chintu and Golu burst out laughing!",
+      "scene_prompt": "Medium comedy shot, Minku turning around in total confusion holding the empty stick while Chintu rabbit and Golu elephant laugh joyfully behind a bush",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "Chintu pulled out a second cotton candy he kept safe, and all three friends shared it happily. Sharing always tastes sweeter than greed!",
+      "scene_prompt": "Warm sunset wide shot, Chintu rabbit holding up a fresh pink cotton candy as Minku blushes humbly and all three friends laugh and share together",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+0Hz"
+    }
+  ]
+}

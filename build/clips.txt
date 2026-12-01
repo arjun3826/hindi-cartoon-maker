@@ -1,0 +1,6 @@
+file 'C:/Users/PC/.gemini/antigravity/scratch/hindi-cartoon-maker/build/clip_1.mp4'
+file 'C:/Users/PC/.gemini/antigravity/scratch/hindi-cartoon-maker/build/clip_2.mp4'
+file 'C:/Users/PC/.gemini/antigravity/scratch/hindi-cartoon-maker/build/clip_3.mp4'
+file 'C:/Users/PC/.gemini/antigravity/scratch/hindi-cartoon-maker/build/clip_4.mp4'
+file 'C:/Users/PC/.gemini/antigravity/scratch/hindi-cartoon-maker/build/clip_5.mp4'
+file 'C:/Users/PC/.gemini/antigravity/scratch/hindi-cartoon-maker/build/clip_6.mp4'

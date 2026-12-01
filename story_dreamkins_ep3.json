@@ -1,0 +1,43 @@
+{
+  "character_sheet": "High-quality 3D cartoon animation, colorful Indian jungle environment, cinematic lighting, Chintu a cute white rabbit wearing a sky-blue vest, Golu a chubby grey baby elephant wearing a yellow neck scarf, Minku a mischievous brown monkey wearing a red bandana",
+  "title": "मिंकू के जादुई जूते उसे हवा में उड़ा ले गए! 👟😲 | ARYAN DREAMKINS #Shorts",
+  "description": "मिंकू बंदर को जंगल में मिले चमकते स्प्रिंग वाले जूते! 👟✨ उसने घमंड में ऊँची छलांग लगाई, लेकिन फिर जो हुआ देखकर सबकी हँसी छूट गई! 😂🌳\n\n💡 Moral: कभी अपनी चीज़ों पर घमंड मत करो, मुश्किल में दोस्त ही काम आते हैं।\n\n🔔 हर दिन नई 3D हिंदी कहानियों के लिए ARYAN DREAMKINS को Subscribe करें!\n\n#Shorts #AryanDreamkins #HindiMoralStories #3DCartoon #JungleStories #KidsStories",
+  "scenes": [
+    {
+      "hindi_text": "अरे! मिंकू बंदर को जंगल के रास्ते में चमकते हुए लाल स्प्रिंग वाले जूते मिल गए!",
+      "scene_prompt": "Dynamic wide shot, mischievous brown monkey Minku in a red bandana discovering bright shiny red spring-loaded sneakers on a sunny Indian jungle path looking super excited",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+2Hz"
+    },
+    {
+      "hindi_text": "जूते पहनते ही मिंकू हवा में उछलने लगा और घमंड से बोला, देखो गोलू! अब मैं पूरे जंगल का सबसे तेज़ जानवर हूँ!",
+      "scene_prompt": "Action shot, Minku monkey bouncing high into the air wearing shiny red sneakers while Golu baby elephant in a yellow scarf and Chintu rabbit in a sky-blue vest watch in amazement below",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+6Hz"
+    },
+    {
+      "hindi_text": "चिंटू ने चेतावनी दी, मिंकू! इतनी ऊँची छलांग मत लगाओ, गिर जाओगे! लेकिन मिंकू ने एक न सुनी।",
+      "scene_prompt": "Close-up worried shot, clever white rabbit Chintu waving his paws in warning from the ground while Minku bounces even higher laughing",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "तभी एक ज़ोरदार उछाल में मिंकू सीधा ऊँचे बाँस के पेड़ पर उल्टा फँस गया! वह चिल्लाया, बचाओ! मुझे नीचे उतारो!",
+      "scene_prompt": "Funny dramatic shot, Minku monkey stuck upside down tangled on a tall swaying bamboo tree branch with his red sneakers dangling and screaming in panic",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "चिंटू ने तुरंत केले के बड़े पत्तों का गद्दा बिछाया और गोलू ने अपनी लंबी सूंड से मिंकू को धीरे से नीचे उतार लिया!",
+      "scene_prompt": "Teamwork action shot, Chintu rabbit arranging big soft green banana leaves on the ground while Golu elephant stretches his long trunk up to gently rescue Minku from the bamboo branch",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-6Hz"
+    },
+    {
+      "hindi_text": "मिंकू ने जूते उतारकर दोस्तों को गले लगाया और बोला, माफ़ करना दोस्तों! असली ताकत दिखावे में नहीं, सच्ची दोस्ती में होती है!",
+      "scene_prompt": "Warm cheerful wide shot, Minku barefoot and smiling humbly hugging Chintu rabbit and Golu elephant together on the grassy jungle path",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+0Hz"
+    }
+  ]
+}

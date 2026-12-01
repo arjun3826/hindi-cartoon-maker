@@ -1,0 +1,43 @@
+{
+  "character_sheet": "High-quality 3D cartoon animation, colorful Indian jungle environment, cinematic lighting, Chintu a cute white rabbit wearing a sky-blue vest, Golu a chubby grey baby elephant wearing a yellow neck scarf, Minku a mischievous brown monkey wearing a red bandana",
+  "title": "जंगल में मिला चमकता जादुई अंडा! 🥚✨ अंदर से क्या निकला? | ARYAN DREAMKINS #Shorts",
+  "description": "जंगल की झाड़ियों में गोलू को मिला एक विशाल चमकता हुआ अंडा! 🥚✨ मिंकू बंदर ने सोचा अंदर खजाना है, लेकिन अंडे से जो निकला उसे देखकर सब हँस पड़े! 😂🦚\n\n💡 Moral: असली खुशी चीजों में नहीं, नए दोस्तों और प्यार में होती है।\n\n🔔 हर दिन नई 3D हिंदी कहानियों के लिए ARYAN DREAMKINS को Subscribe करें!\n\n#Shorts #AryanDreamkins #HindiMoralStories #3DCartoon #JungleStories #KidsStories",
+  "scenes": [
+    {
+      "hindi_text": "अरे! दौड़ते हुए गोलू हाथी का पैर एक चमकते हुए विशाल अंडे से टकरा गया!",
+      "scene_prompt": "Dynamic wide action shot, cute grey baby elephant Golu in a yellow scarf tripping in surprise over a giant glowing rainbow-speckled egg hidden in green jungle bushes",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+2Hz"
+    },
+    {
+      "hindi_text": "गोलू घबराकर बोला, चिंटू! यह चमकता अंडा किसका है? कहीं इसमें कोई जादुई ताकत तो नहीं?",
+      "scene_prompt": "Close-up curious shot, Golu elephant staring nervously at the glowing egg while clever white rabbit Chintu in a sky-blue vest inspects it closely",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-6Hz"
+    },
+    {
+      "hindi_text": "तभी मिंकू बंदर की आंखें चमक उठीं! उसने सोचा, इस अंडे के अंदर ज़रूर सोने का खजाना है! मैं इसे चुपके से ले जाता हूँ!",
+      "scene_prompt": "Medium shot, mischievous brown monkey Minku in a red bandana grinning greedily and sneaking away carrying the big glowing egg in his arms",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+6Hz"
+    },
+    {
+      "hindi_text": "अचानक अंडा ज़ोर से हिलने लगा और उसमें दरार पड़ गई! मिंकू डरकर चिल्लाया, अरे! यह क्या हो रहा है?",
+      "scene_prompt": "Dramatic close-up, bright golden cracks spreading across the giant egg as Minku monkey freezes in comical shock holding it",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "टप! अंडे से एक प्यारा छोटा मोर का बच्चा निकला और मिंकू को देखकर चिल्लाया, मम्मा! मम्मा!",
+      "scene_prompt": "Adorable tiny colorful baby peacock popping out of the cracked eggshell looking lovingly at a shocked Minku monkey while Chintu and Golu burst out laughing",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+10Hz"
+    },
+    {
+      "hindi_text": "छोटा मोर मिंकू के पीछे-पीछे चलने लगा! मिंकू भी मुस्कुरा पड़ा और बोला, खजाना नहीं मिला, लेकिन सबसे प्यारा दोस्त मिल गया!",
+      "scene_prompt": "Warm sunny wide shot, Minku monkey smiling happily while the tiny baby peacock trots behind him alongside Chintu rabbit and Golu elephant in the joyful jungle",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+0Hz"
+    }
+  ]
+}

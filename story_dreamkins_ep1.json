@@ -1,0 +1,43 @@
+{
+  "character_sheet": "High-quality 3D cartoon animation, colorful Indian jungle environment, cinematic lighting, Chintu a cute white rabbit wearing a sky-blue vest, Golu a chubby grey baby elephant wearing a yellow neck scarf, Minku a mischievous brown monkey wearing a red bandana",
+  "title": "मिंकू ने गोलू का आम चुराया… फिर चिंटू ने लगाया गज़ब का दिमाग! 🥭😲 | ARYAN DREAMKINS #Shorts",
+  "description": "मिंकू बंदर ने गोलू हाथी का आखिरी सुनहरा आम चुराकर खोखले पेड़ में छिपा दिया! 🐒🥭 लेकिन चिंटू खरगोश ने जुगनुओं से ऐसा जादू दिखाया कि मिंकू के होश उड़ गए! ✨\n\n💡 Moral: चालाकी से नहीं, सच्ची दोस्ती और समझदारी से सबका दिल जीता जाता है।\n\n🔔 हर दिन नई 3D हिंदी कहानियों के लिए ARYAN DREAMKINS को Subscribe करें!\n\n#Shorts #AryanDreamkins #HindiMoralStories #3DCartoon #JungleStories #KidsStories",
+  "scenes": [
+    {
+      "hindi_text": "अरे! मिंकू बंदर ने गोलू हाथी के हाथ से आखिरी सुनहरा आम छीना और पेड़ पर भाग गया!",
+      "scene_prompt": "Dynamic wide action shot, mischievous brown monkey Minku in a red bandana snatching a bright golden mango from cute grey baby elephant Golu in a yellow scarf and leaping onto a jungle branch",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+2Hz"
+    },
+    {
+      "hindi_text": "गोलू रोने लगा, अरे चिंटू! यह आम मैंने अपनी माँ के जन्मदिन के लिए बचाकर रखा था! चिंटू ने कहा, रो मत गोलू, हम आम वापस लेकर रहेंगे!",
+      "scene_prompt": "Close-up emotional shot, baby elephant Golu wiping tears with his trunk while clever white rabbit Chintu in a sky-blue vest places a comforting paw on Golu's knee",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-6Hz"
+    },
+    {
+      "hindi_text": "मिंकू ने चुपके से आम एक खोखले तने में छिपा दिया और मुस्कुराकर बोला, मैंने कोई आम नहीं देखा, मेरे हाथ तो खाली हैं!",
+      "scene_prompt": "Medium shot, Minku monkey hiding the golden mango inside a dark hollow banyan log and holding up his empty hands with a cheeky grin",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+6Hz"
+    },
+    {
+      "hindi_text": "तभी चिंटू ने देखा कि उस खोखले तने के अंदर से चमकते हुए जुगनू निकल रहे हैं! चिंटू ने गोलू के कान में एक गज़ब का प्लान बताया।",
+      "scene_prompt": "Close-up mystery shot, glowing golden fireflies floating out of the hollow log while Chintu rabbit grins brightly and whispers a clever plan into Golu elephant's big ear",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "गोलू ने तने में जोर से हवा फूँकी और सारे जुगनू चमक उठे! मिंकू डरकर चिल्लाया, बचाओ! तने के अंदर भूत है! ये लो तुम्हारा आम!",
+      "scene_prompt": "Funny dramatic shot, Golu blowing air into the hollow log making bright glowing fireflies swirl out like a friendly sparkling ghost while Minku jumps in comical shock dropping the golden mango",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "मिंकू ने शर्मिंदा होकर माफी माँगी और चिंटू ने आम के तीन बराबर हिस्से किए। सच्ची दोस्ती और समझदारी से सबका दिल जीता जाता है!",
+      "scene_prompt": "Warm sunset wide shot, Chintu, Golu, and Minku sitting happily together on a grassy jungle clearing sharing slices of the golden mango with big smiles",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+0Hz"
+    }
+  ]
+}

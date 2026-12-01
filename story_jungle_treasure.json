@@ -1,0 +1,133 @@
+{
+  "character_sheet": "Chintu a small clever brown monkey, Sheru a brave golden lion, Meeku a sly orange fox, Golu a cute grey baby elephant, and Mitthu a colorful green talking parrot in a vibrant 3D Indian jungle",
+  "title": "जंगल का रहस्यमयी खजाना 🐒✨ | Hindi 3D Cartoon Moral Story | Aryan Toon Tales",
+  "description": "एक रात जंगल के पुराने पहाड़ से अजीब सी रोशनी निकलने लगी… चिंटू बंदर, शेरू शेर, गोलू हाथी, मिट्ठू तोता और चालाक लोमड़ी मीकू निकले एक रहस्यमयी खजाने की खोज में! 🌳💎\n\nक्या मीकू का लालच सब पर भारी पड़ेगा, या दोस्ती की जीत होगी? पूरी 3D हिंदी कार्टून कहानी अंत तक ज़रूर देखें!\n\n💡 कहानी की सीख: लालच कभी सच्ची खुशी नहीं दे सकता। असली खजाना सोना-चांदी नहीं, बल्कि सच्चे दोस्त और उनका प्यार होता है।\n\n🔔 ऐसी ही मज़ेदार और शिक्षाप्रद कहानियों के लिए @AryanToonTales12 को Subscribe करें!\n\n#HindiStories #MoralStories #HindiKahaniya #3DCartoon #JungleStory #AryanToonTales",
+  "scenes": [
+    {
+      "hindi_text": "बहुत समय पहले की बात है। एक घने जंगल में कई जानवर खुशी-खुशी रहते थे। एक रात अचानक जंगल के पुराने पहाड़ से अजीब सी रोशनी निकलने लगी। सभी जानवर डर गए।",
+      "scene_prompt": "Lush Indian jungle at night, mysterious glowing golden light beams coming from an ancient mountain peak, frightened jungle animals looking up"
+    },
+    {
+      "hindi_text": "तभी एक बूढ़े तोते ने कहा, मैंने अपने दादाजी से सुना था कि उस पहाड़ के अंदर एक रहस्यमयी खजाना छिपा हुआ है!",
+      "scene_prompt": "Colorful green parrot Mitthu perched on a branch speaking excitedly to Chintu monkey, Sheru lion, and Golu elephant under moonlight",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "खजाने का नाम सुनते ही चालाक लोमड़ी मीकू की आंखें चमक उठीं। अगर मुझे वह खजाना मिल गया, तो मैं पूरे जंगल का सबसे अमीर जानवर बन जाऊंगी! लेकिन उसे नहीं पता था कि उस खजाने तक पहुंचना इतना आसान नहीं था।",
+      "scene_prompt": "Sly orange fox Meeku grinning greedily with sparkling eyes imagining golden coins in the night jungle",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "अगली सुबह चिंटू बंदर, शेरू शेर और गोलू हाथी खजाने की खोज में निकल पड़े। मीकू लोमड़ी भी उनके साथ चलने लगी।",
+      "scene_prompt": "Bright sunny morning in the jungle, Chintu monkey, Sheru lion, Golu elephant, and Meeku fox walking together on a forest trail"
+    },
+    {
+      "hindi_text": "दोस्तों, हमें मिलकर खजाना खोजना चाहिए। किसी को अकेले जाने की जरूरत नहीं है।",
+      "scene_prompt": "Small clever monkey Chintu smiling warmly and gesturing to his animal friends to stay united",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "हां-हां! बिल्कुल! हम सब अच्छे दोस्त हैं! लेकिन मीकू के मन में कुछ और ही चल रहा था। वह सोच रही थी कि जैसे ही खजाना मिलेगा, वह सबको धोखा देकर अकेले लेकर भाग जाएगी।",
+      "scene_prompt": "Sly orange fox Meeku smiling falsely while secretly glancing sideways with a sneaky expression",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "तभी मिट्ठू तोता उड़ता हुआ आया। रुको! मेरे पास एक पुराना नक्शा है। इसमें खजाने तक पहुंचने का रास्ता बना हुआ है! सभी जानवर खुशी से उछल पड़े।",
+      "scene_prompt": "Green parrot Mitthu flying down holding an old rolled treasure map in its beak while Chintu, Sheru, and Golu cheer happily",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "नक्शे के अनुसार सभी जानवर एक खतरनाक नदी के पास पहुंचे। नदी पर एक बहुत पुराना लकड़ी का पुल था। मुझे तो इस पुल से डर लग रहा है। यह कभी भी टूट सकता है!",
+      "scene_prompt": "Fast rushing jungle river with an old creaky wooden rope bridge, cute grey baby elephant Golu looking nervously at the bridge",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz"
+    },
+    {
+      "hindi_text": "डरो मत गोलू! मैं पहले जाता हूं। जैसे ही शेरू पुल के बीच पहुंचा, एक लकड़ी टूट गई! बचाओ! कोई मेरी मदद करो!",
+      "scene_prompt": "Brave golden lion Sheru stepping onto the middle of the wooden bridge as a plank snaps underneath him over the rushing river",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-10Hz"
+    },
+    {
+      "hindi_text": "चिंटू ने तुरंत एक मजबूत बेल पकड़ी और शेरू की तरफ फेंक दी। शेरू भाई! इसे पकड़ लो! गोलू ने अपनी सूंड से बेल खींची और शेरू को सुरक्षित बाहर निकाल लिया।",
+      "scene_prompt": "Chintu monkey throwing a strong jungle vine to Sheru lion while Golu elephant pulls the vine with his trunk rescuing Sheru"
+    },
+    {
+      "hindi_text": "धन्यवाद चिंटू! तुम्हारी समझदारी ने आज मेरी जान बचा ली। सभी आगे बढ़ गए, लेकिन मीकू अब भी सिर्फ खजाने के बारे में सोच रही थी।",
+      "scene_prompt": "Sheru lion thanking Chintu monkey gratefully on the riverbank while Meeku fox walks ahead impatiently",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-10Hz"
+    },
+    {
+      "hindi_text": "कुछ दूर चलने के बाद उन्हें एक बड़ी रहस्यमयी गुफा दिखाई दी। गुफा के दरवाजे पर लिखा था, जो दूसरों की मदद करेगा, वही खजाने तक पहुंच पाएगा।",
+      "scene_prompt": "Giant ancient stone cave entrance covered in glowing mystical carvings and vines in the deep jungle"
+    },
+    {
+      "hindi_text": "अरे वाह! यह तो कोई पहेली लगती है! यह सब बेकार की बातें हैं। हमें जल्दी से अंदर जाना चाहिए!",
+      "scene_prompt": "Mitthu parrot pointing curiously at the glowing cave symbols while Meeku fox impatiently gestures to rush inside",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "गुफा के अंदर तीन रास्ते थे। पहले रास्ते पर शेर का निशान था, दूसरे रास्ते पर हाथी का निशान था, और तीसरे रास्ते पर एक छोटे बंदर का निशान था। दोस्तों, शायद यह रास्ते हमारी ताकत नहीं, हमारी समझदारी को परखेंगे।",
+      "scene_prompt": "Inside the glowing crystal cave showing three arched stone tunnels marked with lion, elephant, and monkey symbols"
+    },
+    {
+      "hindi_text": "तभी गुफा के अंदर से एक भारी आवाज आई। सही रास्ता चुनो, वरना हमेशा के लिए यहीं फंस जाओगे!",
+      "scene_prompt": "Dramatic glowing blue-gold light echoing from deep inside the mysterious cave while all five animals look startled",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-15Hz"
+    },
+    {
+      "hindi_text": "मीकू ने मौका देखकर बाकी जानवरों से कहा, तुम सब यहीं रुको। मैं आगे जाकर रास्ता देखती हूं। लेकिन वह चुपके से तीसरे रास्ते में घुस गई।",
+      "scene_prompt": "Sly fox Meeku sneaking quietly into the third stone tunnel alone while the other animals wait behind",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "अंदर पहुंचकर उसे एक बड़ा सुनहरा दरवाजा दिखाई दिया। दरवाजे के पीछे ढेर सारे सोने के सिक्के, हीरे और जवाहरात चमक रहे थे। हा हा हा! आखिरकार मुझे खजाना मिल ही गया!",
+      "scene_prompt": "Meeku fox standing in awe before a massive golden treasure room overflowing with sparkling gold coins, crowns, and diamonds",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "जैसे ही उसने सोने का मुकुट उठाया, गुफा हिलने लगी। अचानक बड़े-बड़े पत्थर गिरने लगे। बचाओ! मुझे बाहर निकालो!",
+      "scene_prompt": "Cave ceiling shaking with falling rocks and dust as Meeku fox drops the golden crown in panic",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+6Hz"
+    },
+    {
+      "hindi_text": "चिंटू और उसके दोस्त मीकू की आवाज सुनकर वहां पहुंचे। उन्होंने देखा कि मीकू एक बड़े पत्थर के नीचे फंस गई थी। इसने हमें धोखा दिया था, इसे यहीं छोड़ दो! हां, इसने तो हमसे झूठ बोला था।",
+      "scene_prompt": "Chintu, Sheru, and Golu arriving inside the crumbling cave seeing Meeku fox trapped under a heavy boulder"
+    },
+    {
+      "hindi_text": "लेकिन चिंटू ने कहा, दोस्तों, अगर हम भी इसे अकेला छोड़ देंगे, तो हममें और इसमें क्या फर्क रहेगा? गोलू ने अपनी सूंड से पत्थर उठाया, शेरू ने अपनी पूरी ताकत लगाई, और चिंटू ने मीकू को बाहर खींच लिया।",
+      "scene_prompt": "Golu elephant lifting the heavy boulder with his trunk, Sheru lion pushing with all his strength, and Chintu monkey pulling Meeku out safely"
+    },
+    {
+      "hindi_text": "मुझे माफ कर दो। मैंने लालच में आकर तुम सबको धोखा दिया। गलती करने से कोई बुरा नहीं बन जाता, लेकिन अपनी गलती न मानना गलत है।",
+      "scene_prompt": "Tearful Meeku fox apologizing humbly while Chintu monkey places a comforting paw on her shoulder",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+0Hz"
+    },
+    {
+      "hindi_text": "अचानक गुफा की दीवार पर एक सुनहरी रोशनी चमकने लगी। एक बड़ा दरवाजा अपने आप खुल गया। अंदर एक विशाल सोने का पेड़ था, जिसकी शाखाओं पर चमकते हुए रत्न लगे थे। सभी जानवर हैरान रह गए।",
+      "scene_prompt": "Magical golden stone door opening to reveal a giant glowing golden tree with sparkling gem fruits inside a peaceful crystal chamber"
+    },
+    {
+      "hindi_text": "तभी एक रहस्यमयी आवाज आई। यह खजाना सोना या हीरे नहीं हैं। यह खजाना है दोस्ती, विश्वास और एक-दूसरे की मदद करने की भावना। सभी जानवरों को समझ आया कि असली खजाना उनकी दोस्ती थी।",
+      "scene_prompt": "All five animals standing together beneath the glowing golden gem tree smiling warmly at each other in golden light",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-15Hz"
+    },
+    {
+      "hindi_text": "सभी जानवर गुफा से बाहर आए। जंगल में सूरज की सुनहरी रोशनी फैल रही थी। लालच कभी सच्ची खुशी नहीं दे सकता, असली खजाना सच्चे दोस्त और उनका प्यार होता है। अगर आपको चिंटू और उसके दोस्तों की कहानी पसंद आई, तो आर्यन टून टेल्स को सब्सक्राइब जरूर करें। मिलते हैं एक नई मजेदार कहानी में!",
+      "scene_prompt": "Warm sunrise over the vibrant green jungle, Chintu, Sheru, Golu, Meeku, and Mitthu celebrating happily together as best friends"
+    }
+  ]
+}

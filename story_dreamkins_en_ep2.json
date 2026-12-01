@@ -1,0 +1,44 @@
+{
+  "character_sheet": "High-quality 3D cartoon animation, colorful Indian jungle environment, cinematic lighting, Chintu a cute white rabbit wearing a sky-blue vest, Golu a chubby grey baby elephant wearing a yellow neck scarf, Minku a mischievous brown monkey wearing a red bandana",
+  "voice": "en-US-AndrewNeural",
+  "title": "Minku Painted Himself Gold to Be Jungle King… Until It Rained! 👑😂 | ARYAN DREAMKINS #Shorts",
+  "description": "Minku the cheeky monkey covered himself in shiny golden paint and declared himself the Golden King of the Jungle! 🐒👑 But clever Chintu noticed dark rain clouds rolling in… watch the hilarious ending! 🌧️😂\n\n💡 Moral: Fake pride washes away fast, but true friendship lasts forever!\n\n🔔 Subscribe to ARYAN DREAMKINS for daily 3D cartoon adventures!\n\n#Shorts #AryanDreamkins #MoralStories #3DCartoon #FunnyShorts #KidsStories",
+  "scenes": [
+    {
+      "hindi_text": "Wait a second! Why is Minku the monkey glowing like solid gold from head to toe?",
+      "scene_prompt": "Dynamic wide shot, mischievous brown monkey Minku in a red bandana covered head-to-toe in shiny metallic gold paint standing proudly on a jungle rock while baby elephant Golu in a yellow scarf and white rabbit Chintu in a sky-blue vest stare in surprise",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+2Hz"
+    },
+    {
+      "hindi_text": "Minku announced proudly, Bow down, Golu! I am the Golden King of the Jungle now! Bring me ten bananas!",
+      "scene_prompt": "Medium comedy shot, shiny gold-painted Minku monkey wearing a leafy crown posing arrogantly with arms crossed while Golu baby elephant looks confused",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+6Hz"
+    },
+    {
+      "hindi_text": "Golu whispered worriedly, Chintu, should we really obey him? Chintu looked up at the dark grey clouds and grinned.",
+      "scene_prompt": "Close-up clever shot, white rabbit Chintu in a sky-blue vest glancing up at approaching dark rain clouds and winking slyly at Golu elephant",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+4Hz"
+    },
+    {
+      "hindi_text": "Chintu bowed politely and said, Your Majesty! A true Golden King deserves the highest hilltop throne in the open sky!",
+      "scene_prompt": "Medium shot, Chintu rabbit gesturing politely toward a tall open grassy hilltop rock under dark storm clouds as gold-painted Minku climbs up eagerly",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+3Hz"
+    },
+    {
+      "hindi_text": "Suddenly, splash! Heavy jungle rain poured down, washing every drop of golden paint right off Minku!",
+      "scene_prompt": "Funny dramatic action shot, sudden heavy rain pouring down on Minku on the hilltop as shiny golden paint washes off into puddles revealing his soaked brown fur while Minku shivers in shock",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+8Hz"
+    },
+    {
+      "hindi_text": "Golu held a giant banana leaf umbrella over Minku, and everyone laughed. Fake pride washes away fast, but true friendship lasts forever!",
+      "scene_prompt": "Warm cheerful wide shot after the rain with a rainbow in the sky, Golu elephant holding a giant green banana leaf umbrella over blushing Minku and smiling Chintu rabbit",
+      "voice": "en-US-AndrewNeural",
+      "pitch": "+0Hz"
+    }
+  ]
+}
